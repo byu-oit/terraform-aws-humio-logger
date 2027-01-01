@@ -14,7 +14,7 @@ jobs:
     name: Run All Checks
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v7
       - uses: actions/setup-node@v3
         with:
           node-version: 16
@@ -39,7 +39,7 @@ jobs:
     name: Terraform Format
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v7
 
       - name: Terraform Setup
         uses: hashicorp/setup-terraform@v2
@@ -54,7 +54,7 @@ jobs:
     name: Validate AWS provider 5 compatibility
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v7
 
       - name: Terraform Setup
         uses: hashicorp/setup-terraform@v2
@@ -83,7 +83,7 @@ jobs:
       id-token: write
       security-events: write
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v7
 
       - name: Configure AWS credentials
         uses: aws-actions/configure-aws-credentials@v2
